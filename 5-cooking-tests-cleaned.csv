@@ -1,0 +1,49 @@
+dish_no,kind,cooking_level,ingredients,added,seconds_from_first_ingredient,seconds_exact,hunger_gain,predicted,difference,used_in_fit,note
+1,pot dish,10,Raw Meat x 1,one at a time,38,no (pot time - 2 s),12.2,12.1,0.1,yes,level read from the game later (10)
+2,pot dish,10,Raw Meat x 4 (4 adds),one at a time,28,no (pot time - 2 s),30.2,29.6,0.6,yes,
+3,pot dish,11,Raw Meat x 4,all at once,36,no (pot time - 2 s),12.6,12.6,0.0,yes,
+4,pot dish,12,Raw Meat x 1,one at a time,19,no (pot time - 2 s),13,12.3,0.7,yes,
+6,eaten raw,,Old Fish Meat,,,,1,,,no,old food
+7,eaten raw,,Onion,,,,3,,,no,raw value check
+8,eaten raw,,Lettuce,,,,2,,,no,raw value check
+9,eaten raw,,Tomato,,,,4,,,no,raw value check
+10,eaten raw,,Egg,,,,4,,,no,raw value check
+11,eaten raw,,Salmonberry,,,,7,,,no,raw value check
+12,pot dish,12,Raw Meat x 1,one at a time,178,no (pot time - 2 s),18.3,20.2,-1.9,no,fire went out mid-cook
+13,pot dish,12,Raw Meat x 1,one at a time,185,no (pot time - 2 s),19.7,20.5,-0.8,yes,
+14,pot dish,13,Raw Meat x 1,one at a time,478,no (pot time - 2 s),33.9,35.6,-1.7,no,ingredient add time not recorded; likely added late
+15,pot dish,13,Raw Meat x 1,one at a time,478,no (pot time - 2 s),36.2,35.6,0.6,yes,
+16,pot dish,14,Raw Meat x 28,all at once,33,no (pot time - 2 s),42.5,42.5,0.0,yes,hits the maximum
+18,pot dish,15,Raw Meat x 28,all at once,33,no (pot time - 2 s),43.7,43.8,-0.0,yes,hits the maximum
+19,pot dish,16,"Raw Meat x 1, Fish Meat x 1",one at a time,34,no (pot time - 2 s),19.5,19.3,0.2,yes,
+20,pot dish,16,"Raw Meat x 1, Fish Meat x 1",one at a time,35,no (pot time - 2 s),19.6,19.3,0.3,yes,
+21,pot dish,17,Raw Meat x 10 (10 adds),one at a time,28,no (pot time - 2 s),46.2,46.3,-0.0,yes,hits the maximum
+22,pot dish,18,Raw Meat x 10 (10 adds),one at a time,31,no (pot time - 2 s),47.5,47.5,0.0,yes,hits the maximum
+23,pot dish,18,"Raw Meat x 5 (5 adds), Fish Meat x 5 (5 adds)",one at a time,31,no (pot time - 2 s),47.5,47.5,0.0,yes,hits the maximum
+24,pot dish,18,Raw Meat x 1,one at a time,20,no (pot time - 2 s),16,15.7,0.3,yes,
+25,pot dish,19,Raw Meat x 1,one at a time,22,no (pot time - 2 s),16.6,16.3,0.3,yes,
+26,pot dish,19,Raw Meat x 1,one at a time,23,no (pot time - 2 s),16.7,16.4,0.3,yes,
+27,pot dish,19,Raw Meat x 1,one at a time,24,no (pot time - 2 s),16.7,16.4,0.3,yes,
+28,pot dish,19,Raw Meat x 1,one at a time,25,no (pot time - 2 s),16.8,16.5,0.3,yes,
+29,pot dish,19,Raw Meat x 1,one at a time,27,no (pot time - 2 s),16.8,16.6,0.2,yes,
+30,pot dish,19,Raw Meat x 1,one at a time,27,no (pot time - 2 s),16.8,16.6,0.2,yes,
+32,pot dish,19,Raw Meat x 1,one at a time,28,no (pot time - 2 s),16.9,16.6,0.3,yes,
+33,pot dish,20,Raw Meat x 1,one at a time,29,no (pot time - 2 s),17.4,17.2,0.2,yes,
+34,pot dish,20,Raw Meat x 1,one at a time,30,yes,17.5,17.3,0.2,yes,
+35,pot dish,20,Raw Meat x 7 (7 adds),one at a time,28,yes,50,50.0,0.0,yes,hits the maximum
+36,pot dish,20,Raw Meat x 6 (6 adds),one at a time,28,yes,47.2,47.2,0.0,yes,
+37,pot dish,20,Raw Meat x 8 (8 adds),one at a time,29,yes,50,50.0,0.0,yes,hits the maximum
+38,pot dish,21,Raw Meat x 2,all at once,30,yes,18,17.8,0.2,yes,
+39,pot dish,21,Raw Meat x 8,all at once,30,yes,24,23.8,0.2,yes,
+40,pot dish,21,Raw Meat x 16,all at once,30,yes,36,35.8,0.2,yes,
+41,pot dish,21,Raw Meat x 10 (10 adds),one at a time,299,yes,51.2,51.3,-0.0,yes,hits the maximum
+43,pot dish,22,Raw Meat x 1,one at a time,755,yes,52.5,52.5,0.0,yes,"test E: cook + eat logged as two rows (42+43), merged; hits the maximum"
+44,pot dish,22,Raw Meat x 1,one at a time,19,yes,18,17.9,0.1,yes,
+45,pot dish,22,Raw Meat x 25,all at once,28,yes,52.5,52.5,0.0,yes,hits the maximum
+46,pot dish,22,Raw Meat x 3 (3 adds),one at a time,59,yes,31.8,31.8,-0.0,no (confirmation),predicted before cooking
+48,pot dish,22,Raw Meat x 1,one at a time,119,yes,22.9,22.8,0.1,no (confirmation),predicted before cooking
+49,pot dish,22,Fish Meat x 3 (3 adds),one at a time,46,yes,25.2,25.2,0.0,no (confirmation),predicted before cooking
+50,pot dish,23,Raw Meat x 7,all at once,30,yes,25,24.9,0.1,no (confirmation),predicted before cooking
+51,pot dish,23,Raw Meat x 5 (5 adds),one at a time,28,yes,42.8,42.9,-0.1,no (confirmation),predicted before cooking
+52,pot dish,23,Raw Meat x 4 (4 adds),one at a time,361,yes,53.3,53.3,-0.0,no (confirmation),predicted before cooking
+53,pot dish,23,Egg x 2 (2 adds),one at a time,27,yes,20.8,20.8,-0.0,no (confirmation),predicted before cooking
